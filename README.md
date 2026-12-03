@@ -21,3 +21,5 @@ Recorded reference tests passed 28 gameplay-state checkpoints across four events
 ## Credits
 
 Original game and artwork: Epyx / Atari, 1989. No rights to the original game or artwork are claimed. Lynx implementation guidance and offline reference: [Handy / libretro](https://github.com/libretro/libretro-handy). See [NOTICE.txt](NOTICE.txt).
+
+[Buy me a coffee](https://buymeacoffee.com/dhooksterm)
